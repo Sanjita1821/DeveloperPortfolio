@@ -4,14 +4,14 @@
 
 | Component | Specification |
 |---|---|
-| CPU Model | See system_hardware.txt |
-| CPU Cores | See system_hardware.txt |
-| Total RAM | See system_hardware.txt |
-| Available RAM | See system_hardware.txt |
-| Primary Storage | See system_hardware.txt |
-| Storage Type | Check lsblk ROTA value |
-| Operating System | See system_hardware.txt |
-| Kernel Version | See system_hardware.txt |
+| CPU Model | 11th Gen Intel Core i3-1115G4 @ 3.00GHz |
+| CPU Cores | 2 |
+| Total RAM | 3.7 GiB |
+| Available RAM | 3.3 GiB |
+| Primary Storage | 1 TB virtual disk (WSL) |
+| Storage Type | Virtual disk; underlying SSD/HDD unknown |
+| Operating System | Ubuntu 26.04.1 LTS |
+| Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
 ## Binary Number Representation
 
@@ -44,4 +44,4 @@ Reading remainders from bottom to top:
 
 ### Why Computers Use Binary
 
-Computers use binary because electronic circuits can reliably represent two states, ON (1) and OFF (0).
+Computers use binary because electronic circuits can reliably represent two states: ON (1) and OFF (0).

@@ -1,53 +1,47 @@
 # Linux System Profile
 
-**Name:** Sanjita Guha  
-**Roll Number:** 2601630019  
-**Environment:** Ubuntu 26.04.1 LTS (WSL2)
-
-## System Information
+## Hardware and Operating System
 
 | Component | Specification |
 |---|---|
-| CPU Model | 11th Gen Intel Core i3-1115G4 @ 3.00 GHz |
-| CPU Cores | 2 physical cores, 4 logical CPUs |
-| Total RAM (Ubuntu environment) | 3.7 GiB |
-| Available RAM (Ubuntu environment) | 3.3 GiB |
-| Storage (Ubuntu virtual disk) | 1007 GB |
-| Windows C: Drive | 475 GB total, 249 GB available |
-| Operating System | Ubuntu 26.04.1 LTS |
-| Kernel Version | Linux 6.18.58.1-microsoft-standard-WSL2 |
-| Architecture | x86_64 |
+| CPU Model | See system_hardware.txt |
+| CPU Cores | See system_hardware.txt |
+| Total RAM | See system_hardware.txt |
+| Available RAM | See system_hardware.txt |
+| Primary Storage | See system_hardware.txt |
+| Storage Type | Check lsblk ROTA value |
+| Operating System | See system_hardware.txt |
+| Kernel Version | See system_hardware.txt |
 
 ## Binary Number Representation
 
-### 1. Decimal 75 to Binary
+### Decimal 75 to Binary
 
-Repeated division by 2:
+75 / 2 = 37 remainder 1
+37 / 2 = 18 remainder 1
+18 / 2 = 9 remainder 0
+9 / 2 = 4 remainder 1
+4 / 2 = 2 remainder 0
+2 / 2 = 1 remainder 0
+1 / 2 = 0 remainder 1
 
-| Division | Quotient | Remainder |
-|---|---:|---:|
-| 75 ÷ 2 | 37 | 1 |
-| 37 ÷ 2 | 18 | 1 |
-| 18 ÷ 2 | 9 | 0 |
-| 9 ÷ 2 | 4 | 1 |
-| 4 ÷ 2 | 2 | 0 |
-| 2 ÷ 2 | 1 | 0 |
-| 1 ÷ 2 | 0 | 1 |
+Reading remainders from bottom to top:
 
-Reading the remainders from bottom to top:
+75 = 1001011 (Binary)
 
-**75 = 1001011₂**
+### Binary 110101 to Decimal
 
-### 2. Binary 110101 to Decimal
+1 x 2^5 = 32
+1 x 2^4 = 16
+0 x 2^3 = 0
+1 x 2^2 = 4
+0 x 2^1 = 0
+1 x 2^0 = 1
 
-Using positional weights:
+32 + 16 + 4 + 1 = 53
 
-110101₂ = (1 × 2⁵) + (1 × 2⁴) + (0 × 2³) + (1 × 2²) + (0 × 2¹) + (1 × 2⁰)
+110101 (Binary) = 53 (Decimal)
 
-= 32 + 16 + 0 + 4 + 0 + 1
+### Why Computers Use Binary
 
-**110101₂ = 53₁₀**
-
-### 3. Why Computers Use Binary
-
-Computers use binary because their electronic circuits can easily represent two states: ON (1) and OFF (0).
+Computers use binary because electronic circuits can reliably represent two states, ON (1) and OFF (0).

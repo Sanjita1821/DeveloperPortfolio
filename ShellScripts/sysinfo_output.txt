@@ -1,0 +1,20 @@
+===== SYSTEM INFORMATION REPORT =====
+Name: Sanjita Guha
+Roll No: 2601630019
+Date: Thu Dec  3 21:05:49 UTC 2026
+
+CPU Model:
+                              11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+CPU Core Count: 4
+
+RAM Information:
+Total RAM: 3.7Gi
+Used RAM: 472Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.1
+    101 systemd-udevd    0.0
+     53 systemd-journal  0.0
+
+Report generated successfully.

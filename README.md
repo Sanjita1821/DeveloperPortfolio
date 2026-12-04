@@ -1,39 +1,23 @@
-# DeveloperPortfolio
+# DeveloperPortfolio — Sanjita Guha
 
-**Sanjita Guha**  
-B.Tech CSE – AI & Robotics  
-K.R. Mangalam University | Expected Graduation: 2030
+Welcome to my Developer Portfolio. I am Sanjita Guha, a B.Tech CSE (AI & Robotics) student at K.R. Mangalam University, graduating in 2030.
 
-## About
-This repository documents my capstone work and learning in Linux,
-Bash scripting, Git, APIs, and portfolio development.
+## 1. Linux Commands & System Documentation
+System hardware details, Linux command outputs, and binary number conversions are documented in the `Linux/` folder.
 
-## Repository Structure
-- `Linux/` – Linux commands, hardware profile and binary conversions.
-- `ShellScripts/` – System information and backup scripts.
-- `API/` – GitHub API and JSONPlaceholder API exercises.
-- `Portfolio/` – Resume, personal webpage and learning roadmap.
-- `Screenshots/` – Evidence screenshots.
+## 2. Shell Scripting & Automation
+Bash scripts for system information reporting and automated folder backups are available in `ShellScripts/`.
 
-## Tasks
-### Q1 – Linux
-See `Linux/system_profile.md`, `Linux/system_hardware.txt`
-and `Linux/commands_output.txt`.
+## 3. GitHub & API Interaction
+GitHub profile data and JSONPlaceholder posts fetched using curl and analysed with jq are available in `API/`.
 
-### Q2 – Shell Scripting
-- `ShellScripts/sysinfo.sh`
-- `ShellScripts/backup.sh`
-- `ShellScripts/sysinfo_output.txt`
-- `Screenshots/backup_demo.png`
+## 4. Developer Portfolio & Career Roadmap
+My resume, semester-wise learning roadmap, and portfolio website are included in `Portfolio/` and the root `index.html`.
 
-### Q3 – API Integration
-See `API/github_profile.json`, `API/sample_posts.json`
-and `API/api_summary.md`.
-
-### Q4 – Portfolio
-- `Portfolio/index.html`
-- `Portfolio/learning_roadmap.md`
-- `Portfolio/resume.pdf` (if included)
+## Screenshots
+- Backup demonstration: `Screenshots/backup_demo.png`
+- GitHub profile: `Screenshots/github_profile.png`
+- LinkedIn profile: `Screenshots/linkedin_profile.png`
 
 ## Profiles
 - GitHub: https://github.com/Sanjita1821
